@@ -1,5 +1,5 @@
 ```
-```jsx
+
 [ REQUEST ] 
 
 < heder >
@@ -364,5 +364,4 @@ DELETE	/api/diary/{diaryId}
 {
 	"success"
 }
-```
 ```
