@@ -17,7 +17,7 @@ POST	/api/auth/signup
 {
 	"username" : "user@sample.com",
 	"password" : "1234",
-	"role" : ["user, mod, admin"] -> 프론트에서 만들어서 줘야됨
+	"role" : ["user, mod, admin"] 
 }	
 
 < 로그인 >
